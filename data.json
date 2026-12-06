@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:19:40.484Z",
+  "generatedAt": "2026-12-06T13:31:45.198Z",
   "campuses": {
     "portage": {
       "name": "Portage",
@@ -140,7 +140,7 @@
             "desc": null,
             "section": "Kids",
             "capacity": 20,
-            "available": 20,
+            "available": 19,
             "waitlist": true
           },
           {
@@ -156,7 +156,7 @@
             "desc": null,
             "section": "Kids",
             "capacity": 20,
-            "available": 20,
+            "available": 19,
             "waitlist": true
           },
           {
@@ -212,7 +212,7 @@
             "desc": "Learn to share your faith naturally in everyday life.",
             "section": "Adults",
             "capacity": 18,
-            "available": 17,
+            "available": 16,
             "waitlist": false
           },
           {
@@ -220,7 +220,7 @@
             "desc": "Build a strong, Christ-centered marriage.",
             "section": "Adults",
             "capacity": 18,
-            "available": 18,
+            "available": 16,
             "waitlist": false
           },
           {
