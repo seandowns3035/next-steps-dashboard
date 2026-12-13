@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:31:45.198Z",
+  "generatedAt": "2026-12-13T19:08:03.697Z",
   "campuses": {
     "portage": {
       "name": "Portage",
@@ -66,14 +66,6 @@
             "waitlist": true
           },
           {
-            "name": "Spirit & Truth",
-            "desc": "See the big story of the Bible and grow deeper with God.",
-            "section": "Adults",
-            "capacity": 60,
-            "available": 60,
-            "waitlist": true
-          },
-          {
             "name": "Proclaim",
             "desc": "Learn to share your faith naturally in everyday life.",
             "section": "Adults",
@@ -94,12 +86,20 @@
             "desc": "Ministry training for everyday leaders, one night a week.",
             "section": "Adults",
             "capacity": 64,
-            "available": 64,
+            "available": 63,
             "waitlist": true
           }
         ]
       },
-      "baptism": null,
+      "baptism": {
+        "date": "2027-01-31T13:00:00.000Z",
+        "times": [
+          "2027-01-31T13:00:00.000Z"
+        ],
+        "name": "Richland Water Baptism",
+        "open": true,
+        "url": "https://radiant.churchcenter.com/registrations/events/4083678/reservations/new"
+      },
       "beRadiant": {
         "date": "2026-12-16T23:30:00.000Z",
         "times": [
@@ -200,14 +200,6 @@
             "waitlist": true
           },
           {
-            "name": "Spirit & Truth",
-            "desc": "See the big story of the Bible and grow deeper with God.",
-            "section": "Adults",
-            "capacity": 60,
-            "available": 60,
-            "waitlist": true
-          },
-          {
             "name": "Proclaim",
             "desc": "Learn to share your faith naturally in everyday life.",
             "section": "Adults",
@@ -228,12 +220,20 @@
             "desc": "Ministry training for everyday leaders, one night a week.",
             "section": "Adults",
             "capacity": 88,
-            "available": 88,
+            "available": 87,
             "waitlist": true
           }
         ]
       },
-      "baptism": null,
+      "baptism": {
+        "date": "2027-01-31T13:00:00.000Z",
+        "times": [
+          "2027-01-31T13:00:00.000Z"
+        ],
+        "name": "Richland Water Baptism",
+        "open": true,
+        "url": "https://radiant.churchcenter.com/registrations/events/4083678/reservations/new"
+      },
       "beRadiant": {
         "date": "2026-12-16T23:30:00.000Z",
         "times": [
@@ -247,7 +247,7 @@
     }
   },
   "groups": {
-    "total": 67,
+    "total": 69,
     "types": [
       {
         "name": "Gather",
@@ -261,31 +261,29 @@
       },
       {
         "name": "Grow",
-        "total": 44,
+        "total": 45,
         "breakdown": {
           "Men": 7,
           "Women": 17,
           "Young Adult": 9,
-          "Coed": 11
+          "Coed": 12
         }
       },
       {
         "name": "Go",
-        "total": 7,
+        "total": 8,
         "breakdown": {
           "Men": 1,
           "Women": 0,
           "Young Adult": 0,
-          "Coed": 6
+          "Coed": 7
         }
       }
     ]
   },
   "warnings": [
     "Portage: class name \"First Steps: Feb 3 - Feb 42\" has a date that doesn't exist — check it in Registrations.",
-    "Portage: no upcoming baptism date in Planning Center Registrations (screen shows \"coming soon\").",
     "Portage: no upcoming child dedication date in Planning Center Registrations (screen shows \"coming soon\").",
-    "Richland: no upcoming baptism date in Planning Center Registrations (screen shows \"coming soon\").",
     "Richland: no upcoming child dedication date in Planning Center Registrations (screen shows \"coming soon\")."
   ]
 }
